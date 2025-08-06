@@ -1,0 +1,21 @@
+USE eccomerce;
+SELECT * FROM tamanho;
+
+INSERT INTO tamanho (tamanho) VALUES ('PP');
+INSERT INTO tamanho (tamanho) VALUES ('P');
+INSERT INTO tamanho (tamanho) VALUES ('M');
+INSERT INTO tamanho (tamanho) VALUES ('G');
+INSERT INTO tamanho (tamanho) VALUES ('GG');
+INSERT INTO tamanho (tamanho) VALUES ('XG');
+INSERT INTO tamanho (tamanho) VALUES ('38');
+INSERT INTO tamanho (tamanho) VALUES ('40');
+INSERT INTO tamanho (tamanho) VALUES ('42');
+INSERT INTO tamanho (tamanho) VALUES ('44');
+INSERT INTO tamanho (tamanho) VALUES ('46');
+INSERT INTO tamanho (tamanho) VALUES ('48');
+INSERT INTO tamanho (tamanho) VALUES ('50');
+INSERT INTO tamanho (tamanho) VALUES ('52');
+INSERT INTO tamanho (tamanho) VALUES ('54');
+INSERT INTO tamanho (tamanho) VALUES ('39');
+INSERT INTO tamanho (tamanho) VALUES ('41');
+INSERT INTO tamanho (tamanho) VALUES ('43');

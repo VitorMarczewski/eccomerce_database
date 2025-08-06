@@ -1,0 +1,24 @@
+USE eccomerce;
+SELECT * FROM cor;
+
+INSERT INTO cor (cor) VALUES ('Preto');
+INSERT INTO cor (cor) VALUES ('Branco');
+INSERT INTO cor (cor) VALUES ('Cinza');
+INSERT INTO cor (cor) VALUES ('Azul');
+INSERT INTO cor (cor) VALUES ('Azul Marinho');
+INSERT INTO cor (cor) VALUES ('Vermelho');
+INSERT INTO cor (cor) VALUES ('Verde');
+INSERT INTO cor (cor) VALUES ('Verde Militar');
+INSERT INTO cor (cor) VALUES ('Bege');
+INSERT INTO cor (cor) VALUES ('Marrom');
+INSERT INTO cor (cor) VALUES ('Rosa');
+INSERT INTO cor (cor) VALUES ('Rosa Claro');
+INSERT INTO cor (cor) VALUES ('Amarelo');
+INSERT INTO cor (cor) VALUES ('Laranja');
+INSERT INTO cor (cor) VALUES ('Roxo');
+INSERT INTO cor (cor) VALUES ('Bordô');
+INSERT INTO cor (cor) VALUES ('Off White');
+INSERT INTO cor (cor) VALUES ('Caramelo');
+INSERT INTO cor (cor) VALUES ('Lilás');
+INSERT INTO cor (cor) VALUES ('Dourado');
+INSERT INTO cor (cor) VALUES ('Prata');
